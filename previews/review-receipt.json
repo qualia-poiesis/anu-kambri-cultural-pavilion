@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 286848,
-    "path": "\\\\?\\C:\\github\\poiesis\\anu-kambri-cultural-pavilion\\dist\\anu-kambri-cultural-pavilion.10d",
+    "path": "\\/?/<workspace>/poiesis/anu-kambri-cultural-pavilion/dist/anu-kambri-cultural-pavilion.10d",
     "sha256": "dfba846926d402ce813e4f80d4a0e676efbf31d1a0e8a6ded96d62efa00bf6d6"
   },
   "textures": {
