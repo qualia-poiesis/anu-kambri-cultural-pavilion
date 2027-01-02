@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 926080,
-    "path": "\\\\?\\C:\\github\\poiesis\\anu-kambri-cultural-pavilion\\dist\\anu-kambri-cultural-pavilion.10d",
+    "path": "anu-kambri-cultural-pavilion/dist/anu-kambri-cultural-pavilion.10d",
     "sha256": "d1cacacd8596b638c8f3fed52ceeec3ffb89157174faee6bbee15032d3a8c02e"
   },
   "textures": {
     "asset_key": "outputs/anu-kambri-cultural-pavilion.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\anu-kambri-cultural-pavilion\\dist\\anu-kambri-cultural-pavilion.hmc",
+    "hmc_path": "anu-kambri-cultural-pavilion/dist/anu-kambri-cultural-pavilion.hmc",
     "hmc_sha256": "e9806268c378b1af7e514647047f87b8b3f027ee3b519599b9a08f8c38ab7499",
     "requested": 0,
     "resident": 0
